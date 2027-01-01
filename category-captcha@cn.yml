@@ -1,0 +1,6 @@
+---
+# Generated from https://github.com/v2fly/domain-list-community/blob/master/data/category-captcha
+payload:
+  - '+.challenges.cloudflare-cn.com'
+  - '+.recaptcha-cn.net'
+  - '+.recaptcha.net'
