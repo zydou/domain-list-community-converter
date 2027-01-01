@@ -1,0 +1,15 @@
+.applicationinsights.azure.com
+copilot-telemetry-service.githubusercontent.com
+copilot-telemetry.githubusercontent.com
+.cafe.github.com
+.collector.github.com
+dc.services.visualstudio.com
+rt.services.visualstudio.com
+.browser.events.data.msn.cn
+.browser.events.data.msn.com
+.applicationinsights.io
+.applicationinsights.net
+.aria.ms
+.data.microsoft.com
+.telemetry.microsoft.com
+.nelreports.net

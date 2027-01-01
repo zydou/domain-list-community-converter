@@ -1,0 +1,2 @@
+.ads-twitter.com
+ads-api.twitter.com
