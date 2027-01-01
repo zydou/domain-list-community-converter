@@ -1,0 +1,7 @@
+DOMAIN-SUFFIX,nfnews.com
+DOMAIN-SUFFIX,southcn.com
+DOMAIN-SUFFIX,infzm.com
+DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfzmy.com
+DOMAIN-SUFFIX,oeeee.com

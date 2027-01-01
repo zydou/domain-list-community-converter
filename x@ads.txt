@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,ads-api.twitter.com
